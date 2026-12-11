@@ -1,0 +1,24 @@
+record,delay_ticks,type,arg_a,arg_b,station,decoded
+0,4,1,10,858,1,rider=10 shift=1 edge=IN mark=90
+1,2,1,10,622,1,rider=10 shift=1 edge=OUT mark=110
+2,2,1,20,1300,1,rider=20 shift=2 edge=IN mark=20
+3,2,1,20,1064,1,rider=20 shift=2 edge=OUT mark=40
+4,2,1,20,1064,1,rider=20 shift=2 edge=OUT mark=40
+5,3,4,100,1,1,business_day=100 quota=1
+6,2,4,101,1,1,business_day=101 quota=1
+7,3,2,20,101,1,start/end=20 id_or_sev=101
+8,1,2,60,1,1,start/end=60 id_or_sev=1
+9,1,2,20,101,1,start/end=20 id_or_sev=101
+10,1,2,60,1,1,start/end=60 id_or_sev=1
+11,3,5,20,0,1,rider=20
+12,2,6,20,0,1,rider=20
+13,3,4,100,0,1,business_day=100 quota=0
+14,3,2,95,102,1,start/end=95 id_or_sev=102
+15,1,2,110,2,1,start/end=110 id_or_sev=2
+16,2,1,30,1892,1,rider=30 shift=3 edge=IN mark=100
+17,2,1,30,1641,1,rider=30 shift=3 edge=OUT mark=105
+18,4,4,101,2,1,business_day=101 quota=2
+19,3,3,101,0,1,boundary/reconcile day=101
+20,3,7,20,2,1,rider_or_aid=20 shift_or_0=2
+21,1,7,201,0,1,rider_or_aid=201 shift_or_0=0
+22,3,3,101,0,1,boundary/reconcile day=101
